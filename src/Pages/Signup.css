@@ -1,0 +1,654 @@
+#page{
+    height: 97vh;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+}
+
+#details{
+    height: 600px;
+    width: 350px;
+    border: 1px solid #dbdbdb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    
+}
+
+#login{
+    height: 70px;
+    width: 350px;
+    border: 1px solid #dbdbdb;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#logo{
+    height: 35%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#input-details{
+    height: 60%;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+#logo p{
+    font-size: 15px;
+    font-family:sans-serif;
+    /* margin-bottom: 50px; */
+    color: #929292;
+    font-weight: lighter;
+    width: 90%;
+    text-align: center;
+}
+
+#logo button{
+    background-color:#4c5bfa ;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 80%;
+    font-weight: bold;
+}
+
+#input-details input{
+    background-color:#fafafa;
+    border: 1px solid #e8e6e6;
+    border-radius: 2px;
+    padding: 2px;
+    width: 80%;
+    height: 50px;
+    color: #fffefe;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+#input-details button{
+    background-color:#4c5bfa ;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    width: 80%;
+    font-weight: bold;
+}
+
+#input-details p{
+    font-size: 13px;
+    color: #737373;
+    width: 80%;
+    text-align: center;
+    font-weight: lighter;
+    color: #929292;
+}
+
+#input-details span{
+    color: #4c5bfa;
+}
+
+#login p{
+    font-size: 13px;
+    font-family: sans-serif;
+}
+
+
+/* Login Page CSS */
+
+#loginpages{
+    height: 97vh;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#wallpaper{
+    height: 70%;
+    width: 35%;
+    /* border:1px solid #e8e6e6 ; */
+    background-image: url("src/assets/landing-2x.png");
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size:contain;
+}
+
+#login-details{
+    height: 70%;
+    width: 25%;
+    /* border:1px solid #e8e6e6 ; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+
+#insta-logo{
+    height: 15%;
+    width: 70%;
+    /* border:1px solid #e8e6e6; */
+    background-image: url("src/assets/Instagram_logo.svg (1).png");
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+
+#login-place{
+    height: 30%;
+    width: 80%;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+#login-links{
+    height: 40%;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+#login-place input{
+    background-color:#fafafa;
+    border: 1px solid #e8e6e6;
+    border-radius: 2px;
+    padding: 5px;
+    width: 80%;
+    height: 30px;
+    color: #fffefe;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align:left;
+
+}
+
+#login-place button{
+    background-color:#4c5bfa ;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    width: 80%;
+    font-weight: bold;
+}
+
+#footer{
+    height: 10%;
+    width: 90%;
+    border: 1px solid #e8e6e6;
+}
+
+#login-links a{
+    text-decoration: none;
+    font-weight: bold;
+    color: #4c5bfa;
+}
+
+/* Home Page */
+
+body{
+    /* background-image: url("D:\Instagram-Clone\Frontend\src\assets\instabgi.jpg"); */
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-items: center;
+}
+
+#Page{
+    background-color: #fffefe;
+    border-radius: 20px;
+    height: 670px;
+    width: 1350px;
+    margin-left: 80px;
+    margin-top: 35px;
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+}
+
+#NavigationBox{
+    background-color:#fffefe;
+    box-shadow: 0px 0px 5px gray;
+    height: 670px;
+    width: 220px;
+    border:1px solid #e8e6e6 ;
+    
+}
+
+#MainBox{
+    background-color:#fffefe;
+    height: 670px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#SuggestionsBox{
+    background-color: #fffefe;
+    height: 670px;
+    width: 490px;
+    display: flex;
+    flex-direction: row;
+}
+
+#LogoBox{
+    background-image: url("src/assets/Instagram_logo.svg (1).png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 60px;
+    width: 200px;
+    border-radius: 20px;
+    margin-left: 30px;
+    margin-top: 20px;
+}
+
+#AboutBox{
+    height: 450px;
+    width: 220px;
+    text-decoration: none;
+    display: flex;
+    flex-direction:column;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+}
+
+#ProfileBox{
+    height: 70px;
+    width: 220px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#SecondPhase{
+    height: 670px;
+    width: 600px;
+}
+
+
+
+#stories{
+    border:1px solid #e8e6e6;
+    box-shadow: 0px 0px 10px gray;
+    height: 70px;
+    width: 500px;
+    margin-top: 20px;
+    margin-left: 100px;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+#album1{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\LordShiva.jpg");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#album1 h5{
+    margin-top: 50px;
+    margin-left: 7px;
+}
+
+
+#album2{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\SpyderMan.png");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#album2 h5{
+    margin-top: 50px;
+    margin-left: 7px;
+
+}
+
+#album3{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Seonary.jpg");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#album3 h5{
+    margin-top: 50px;
+    margin-left: 7px;
+
+}
+#album4{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\SriRam.jpg");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+#album4 h5{
+    margin-top: 50px;
+    margin-left: 7px;
+}
+
+#album5{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\depression.jpg");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+#album5 h5{
+    margin-top: 50px;
+    margin-left: 7px;
+}
+
+#album6{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\lion.jpg");
+    border-radius: 100px;
+    border: 3px solid rgb(244, 208, 118);
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#album6 h5{
+    margin-top: 50px;
+    margin-left: 2px;
+}
+
+#posts{
+     /* background-color: black; */
+    border:1px solid #e8e6e6;
+    box-shadow: 0px 0px 10px gray;
+    height: 560px;
+    width: 500px;
+    margin-top: 10px;
+    margin-left: 100px;
+    display: flex;
+    flex-direction:column;
+    gap: 20px;
+}
+#top{
+    /* background-color: tomato; */
+    height: 570px;
+    width: 450px;
+    margin-left: 10px;
+}
+
+#pro{
+    height: 60px;
+    width: 430px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+#post{
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Cat.jpg");
+    height: 490px;
+    width: 430px;
+    margin-top: 10px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.ball{
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Flowers.jpg");
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+}
+
+.details{
+    height: 50px;
+    width: 420px;
+}
+
+#ThirdPhase{
+    height: 670px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+}
+#sug1{
+    height: 50px;
+    width: 50px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Logoin.jpg");
+    border-radius: 100px;
+    margin-top: 10px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+#sug1 h4{
+    margin-left: 60px;
+}
+
+#tag p{
+    margin-left: 70px;
+    margin-top: -8%;
+
+}
+
+#switch h4{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#text h4{
+    margin-top: 50px;
+    margin-left: 30px;
+}
+
+#see p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#s1{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 20px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image:url("D:\Instagram-Clone\Frontend\src\assets\openHand.jpg");
+}
+
+#s1 h4{
+    margin-left: 60px;
+}
+
+#s1a p{
+    margin-left: 70px;
+    margin-top: -8%;
+}
+
+#s1c p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#s2{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 40px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image:url("D:\Instagram-Clone\Frontend\src\assets\boyDep.jpg");
+}
+
+#s2 h4{
+    margin-left: 60px;
+}
+
+#s2a p{
+    margin-left: 70px;
+    margin-top: -8%;
+}
+
+#s2c p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#s3{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 40px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image:url("D:\Instagram-Clone\Frontend\src\assets\Panda.jpg");
+}
+
+#s3 h4{
+    margin-left: 60px;
+}
+
+#s3a p{
+    margin-left: 70px;
+    margin-top: -8%;
+}
+
+#s3c p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#s4{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 40px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image:url("D:\Instagram-Clone\Frontend\src\assets\Everything.jpg");
+}
+
+#s4 h4{
+    margin-left: 60px;
+}
+
+#s4a p{
+    margin-left: 70px;
+    margin-top: -8%;
+}
+
+#s4c p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#s5{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    margin-top: 40px;
+    margin-left: 10px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-image:url("D:\Instagram-Clone\Frontend\src\assets\VT.jpg");
+}
+
+#s5 h4{
+    margin-left: 60px;
+}
+
+#s5a p{
+    margin-left: 70px;
+    margin-top: -8%;
+}
+
+#s5c p{
+    margin-left: 300px;
+    margin-top: -12%;
+    color: steelblue;
+}
+
+#Footer p{
+    font-family: 'Times New Roman', Times, serif;
+    width: 200px;
+    margin-top: 40px;
+    margin-left: 20px;
+}

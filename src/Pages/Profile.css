@@ -1,0 +1,161 @@
+body{
+    background-color:rgb(252, 252, 252);
+}
+
+#Prodata img{
+    height: 150px;
+    width: 150px;
+    border-radius: 100px;
+    margin-left: 400px;
+    margin-top: 50px;
+}
+
+#Prodata h2{
+    margin-left: 580px;
+    margin-top: -10%;
+}
+
+#Prodata h3{
+    margin-left: 580px;
+}
+
+#speci{
+    display: flex;
+    flex-direction: row;
+    margin-left: 580px;
+    margin-top: -1%;
+    gap: 20px;
+}
+
+#Edit{
+    background-color:rgb(68, 67, 67);
+    height:30px;
+    width: 250px;
+    margin-left: 550px;
+    margin-right: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3), 0 0 3px rgba(0,0,0,0.2);
+    cursor: pointer;
+    color: white;
+    padding: 5px;
+    
+}
+
+#Archieve{
+    height:30px;
+    width: 250px;
+    background-color: rgb(69, 68, 68);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3), 0 0 3px rgba(0,0,0,0.2);
+    cursor: pointer;
+    color: white;
+    padding: 5px;
+    
+}
+
+#Rolls{
+    display: flex;
+    flex-direction:row;
+    gap: 10px;
+    margin-left: 560px;
+    margin-top: 20px;
+}
+
+#roll1{
+    height: 60px;
+    width: 60px;
+    border-radius: 100px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Self.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid #333;
+}
+
+#roll1 h4{
+    margin-top: 65px;
+    margin-left: 10px;
+    color:rgb(110, 109, 109);
+}
+
+#roll2{
+    height: 60px;
+    width: 60px;
+    border-radius: 100px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\drink.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid #333;
+}
+
+#roll2 h4{
+    margin-top: 65px;
+    margin-left: 10px;
+    color:rgb(110, 109, 109);
+}
+
+#roll3{
+    height: 60px;
+    width: 60px;
+    border-radius: 100px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Travel.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid #333;
+}
+
+#roll3 h4{
+    margin-top: 65px;
+    margin-left: 10px;
+    color:rgb(110, 109, 109);
+}
+
+#roll4{
+    height: 60px;
+    width: 60px;
+    border-radius: 100px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Ride.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid #333;
+}
+
+#roll4 h4{
+    margin-top: 65px;
+    margin-left: 15px;
+    color:rgb(110, 109, 109);
+}
+
+#roll5{
+    height: 60px;
+    width: 60px;
+    border-radius: 100px;
+    background-image: url("D:\Instagram-Clone\Frontend\src\assets\Nature.avif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    border: 3px solid #333;
+}
+
+#roll5 h4{
+    margin-top: 65px;
+    margin-left: 10px;
+    color:rgb(110, 109, 109);
+}
+
+#items{
+    display: grid;
+    grid-template-columns: repeat(3, 0fr);
+    margin-top: 50px;
+    gap: 25px;
+    justify-content: center;
+
+}
+
+.messagebox{
+    margin-left: 260px;
+    margin-top: -12%;
+}
+
+#collection{
+    border: 2px solid #e8e6e6;
+    box-shadow: 0px 0px 3px gray;
+}
